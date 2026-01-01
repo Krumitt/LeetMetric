@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --progressM: 0%;
+    --progressH: 0%;
+    --progressE: 0%;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Condensed",
+        sans-serif;
+}
+
+input {
+    border: 2px solid lightblue;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 350px;
+
+    background-color: antiquewhite;
+    border-radius: 20px;
+
+}
+
+.graphs {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+
+}
+
+.graphs span {
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: 900;
+    border: 4px solid darkgreen;
+
+}
+
+#easy-pie-graph {
+    background: conic-gradient(lightgreen var(--progressE),
+            gray 0deg);
+}
+
+#med-pie-graph {
+    background: conic-gradient(lightgreen var(--progressM),
+            gray 0deg);
+}
+
+#hard-pie-graph {
+    background: conic-gradient(lightgreen var(--progressH),
+            gray 0deg);
+}
